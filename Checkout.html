@@ -5,32 +5,119 @@ Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this
 -->
 <html>
     <head>
-        <title>Checking out information</title>
+        <title>Checking out</title>
         <meta charset="UTF-8">
-           <nav>
+               <nav>
     <ul>
-       <li><a href="file:///D:/Pizza%20Ordering%20System/public_html/index.html">Home Page</a></li>
-       <li><a href="/">Menu and Customization</a></li>
-       <li><a href="file:///D:/Pizza%20Ordering%20System/public_html/Shopping%20Cart.html">Shopping Cart</a></li>
-       <li><a href="file:///D:/Pizza%20Ordering%20System/public_html/Checkout.html">Checkout</a></li>
-       <li><a href="/">Order Confirmation and Reciept</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/index.html">Home Page</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Menu%20and%20Customization.html">Menu and Customization</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Shopping%20Cart.html">Shopping Cart</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Checkout.html">Checkout</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Order%20Confirmation%20and%20Receipt.html">Order Confirmation and Reciept</a></li>
     </ul>
-            <nav>
+            </nav>
     </head>
+    <style>
+        html {
+                box-sizing: border-box;
+            }
+            * {
+                box-sizing: inherit;
+            }
+            a:link {
+                color: maroon;
+            }
+            a:hover {
+                color: grey;
+            }
+            ul {
+                
+                display: flex;
+                border-top-style: 10px solid gray;
+                width: 1280px;
+                height: 50px;
+                align-items: center;
+                background-color: #ffcc99;
+                list-style: none;
+                padding: .20em;
+               
+            }
+            li {
+              margin: 0 4em;
+            }
+             nav { color: maroon;}
+            
+            footer {
+                color: #A52A2A;
+            }
+            body {
+                text-align: center;
+               
+                font-family: sans-serif;
+               
+               
+                }
+         
+               
+            img {
+                width: 100px;
+                height: 100px;
+                }
+            
+          
+            
+            
+            h1 {
+              
+              
+              text-align: center;
+              font-family: serif;
+              font-weight: normal;
+              test-transform: uppercase;
+              font-size: 3em;
+            }
+            input {
+                ;
+                width: 200px;
+                height: 50px;
+                
+            }
+            form {
+                background-color: #C0C0C0;
+            }
+            #container {
+                background: #FFA500;
+                border: 1px #FFA500;
+            }
+
+    </style>
     <body>
+        <img src ="cart.webp">
         <h1>Checking Out </h1>
         <form action="/mailinglist.php" method="POST">
             <fieldset> 
-                <legend>Join our email list</legend>
+                <legend>Fill Out Form</legend>
                 <p> </P> 
                 <ol>
                     <li><label for="firstlast">Name:</label>
                         <input type="text" name="fullname" id="firstlast"></li>
                     <li><label for="email">Email:</label>
                         <input type="text" name="email" id="email"></li>
+                    <li><label for="card number">Card Number:</label>
+                        <input type="text" name="card number" id="card number"></li>
                 </ol>
-                <input type="submit" value="Submit" id="email"></li
+               
+                   
+                <div id="container">
+                    
+                
+                <input type="submit" value="Submit" id="email">
+                </div>
+                        
+                </form>
             </fieldset>
         </form>
+        
     </body>
 </html>
+

@@ -3,85 +3,121 @@
 Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
 Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/html.html to edit this template
 -->
-<!DOCTYPE html>
 <html>
     <head>
-        <title>Checking out information</title>
+        <title>Menu and Customization</title>
         <meta charset="UTF-8">
            <nav>
     <ul>
-       <li><a href="file:///D:/Pizza%20Ordering%20System/public_html/index.html">Home Page</a></li>
-       <li><a href="/">Menu and Customization</a></li>
-       <li><a href="file:///D:/Pizza%20Ordering%20System/public_html/Shopping%20Cart.html">Shopping Cart</a></li>
-       <li><a href="file:///D:/Pizza%20Ordering%20System/public_html/Checkout.html">Checkout</a></li>
-       <li><a href="/">Order Confirmation and Reciept</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/index.html">Home Page</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Menu%20and%20Customization.html">Menu and Customization</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Shopping%20Cart.html">Shopping Cart</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Checkout.html">Checkout</a></li>
+       <li><a href="file:///D:/HTML5Application/public_html/Order%20Confirmation%20and%20Receipt.html">Order Confirmation and Reciept</a></li>
     </ul>
-            <nav>
+            </nav>
     </head>
-<style>
-  * {
-    box-sizing: border-box;
-  }
-
-  body {
-    font-family: Arial, sans-serif;
-    background-color: #fff5e6;
-    color: #333333;
-    max-width: 900px;
-    margin: 30px auto;
-    padding: 0 20px;
-  }
-
-  h1,
-  h2 {
-    color: #9c2920;
-  }
-
-  ul,
-  form {
-    background-color: white;
-    border: 1px solid #cccccc;
-    border-radius: 8px;
-    padding: 24px;
-  }
-
-  ul {
-    padding-left: 44px;
-  }
-
-  li {
-    margin-bottom: 10px;
-  }
-
-  select,
-  input[type="number"] {
-    font: inherit;
-    padding: 8px;
-    max-width: 100%;
-  }
-
-  input[type="number"] {
-    width: 90px;
-  }
-
-  fieldset {
-    margin: 20px 0;
-    padding: 16px;
-    border: 1px solid #aaaaaa;
-  }
-
-  legend {
-    font-weight: bold;
-  }
-
-  fieldset label {
-    display: inline-block;
-    padding: 6px 0;
-    cursor: pointer;
-  }
-
-  #pizza-price {
-    font-size: 18px;
-    font-weight: bold;
-  }
-
+    <style>
+        html {
+                box-sizing: border-box;
+            }
+            * {
+                box-sizing: inherit;
+            }
+            a:link {
+                color: maroon;
+            }
+            a:hover {
+                color: grey;
+            }
+            ul {
+                
+                display: flex;
+                border-top-style: 10px solid gray;
+                width: 1280px;
+                height: 50px;
+                align-items: center;
+                background-color: #ffcc99;
+                list-style: none;
+                padding: .20em;
+               
+            }
+            li {
+              margin: 0 4em;
+            }
+             nav { color: maroon;}
+            
+            footer {
+                color: #A52A2A;
+            }
+            body {
+                text-align: center;
+                
+                font-family: sans-serif;
+                background-color: #FFEFD5;
+                background-position: 300px 100px;
+                }
+         
+               
+            h1 {
+              background: white ;
+              
+              text-align: center;
+              font-family: serif;
+              font-weight: normal;
+              test-transform: uppercase;
+              font-size: 3em;
+                    
+            }
+            h2 {
+              
+              text-align:center;
+              font-family: serif;
+              font-weight: normal;
+              test-transform: uppercase;
+              color: #FFA500;
+              font-size: 4em;
+             
+            }
+            p.float {
+              float: left;
+              width: 250px;
+              height: 250px;
+              margin: 15px;
+              background: #F2F5d5;
+              color: green;
+              
+            }
+            p{
+                border: 2px red solid;
+            }
+    </style>
+    <body>
+        
+       
+           <button id="freepizza"  >Free Pizza click Here</button>
+       
+        <h1>Menu and Customization</h1>
+        
+        <p class="float">Plain Cheese pizza $10.00<img src="Plain Cheese Pizza.jpg" width="247px" height="228px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <p class="float">Pepperonni Pizza $12.00<img src="Pepperonni Pizza.jpg" width="247px" height="228px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <p class="float">Cheese Pizza with Mushrooms and White Sauce $15.00<img src="Cheese Pizza with mushrooms and white sauce.jpg" width="247px" height="210px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <p class="float">Thin Crust Plain Pizza $10.00<img src="Thin crust cheese Pizza.jpg" width="247px" height="228px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+        <br><p class="float"> Thin Crust Pepperonni Pizza $12.00<img src="Thin Crust pepperonni Pizza.jpg" width="247px" height="210px"><input type="submit" value="Add To Cart"><input type="submit" value="Buy"><input type="submit" value="Customize"></p>
+       
+        <script>
+           
+                 
+                var freepizza = document.getElementById('freepizza');
+                for(var i = 0; i < 20; i++ ) { 
+                    freepizza.onclick = function() {
+                    
+                    
+                    console.log(location.href); 
+                                         location.href = 'file:///D:/HTML5Application/public_html/Order%20Confirmation%20and%20Receipt.html'
+                    }
+                }
+        
+        </script>
+    </body>
+</html>
